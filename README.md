@@ -63,7 +63,7 @@ class Arjun:
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,sklearn,linux,git,github,vscode&perline=8" alt="Data and tools"/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sklearn,linux,git,github,vscode&perline=8" alt="Data and tools"/>
   <br/><sub><b>Data, ML & Tools</b></sub>
 </p>
 
@@ -96,8 +96,8 @@ class Arjun:
 <tr>
 <td width="50%" valign="top">
 
-### 🧵 [Karigariandaz](https://github.com/arjunkadampatil/karigariandaz)
-An export marketplace for authentic **Lucknow Chikankari**, built on field research with twenty-plus artisan shops and workshops. Includes a buyer RFQ flow ([chikankari-rfq](https://github.com/arjunkadampatil/chikankari-rfq)).
+### 🧵 Karigariandaz
+An export marketplace for authentic **Lucknow Chikankari**, built on field research with twenty-plus artisan shops and workshops. Includes a buyer RFQ flow.
 
 `JavaScript` `HTML/CSS` `Render`
 <br/>[🌐 Live demo](https://karigariandaz.onrender.com)
@@ -105,20 +105,20 @@ An export marketplace for authentic **Lucknow Chikankari**, built on field resea
 </td>
 <td width="50%" valign="top">
 
-### 🏥 Clinic Management System
-Full-stack workflow for appointments, billing and prescriptions, with **role-based auth for three user types**. Replaced paper-based processes end to end.
+### 🏥 [Clinic Management System](https://github.com/arjunkadampatil/clinicms)
+Full-stack clinic workflow: **role-based dashboards**, conflict-free appointment booking, and PDF invoices and prescriptions behind a **JWT REST API**.
 
-`Django` `MySQL` `JavaScript`
+`Django REST Framework` `PostgreSQL` `JavaScript`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🎉 EventSphere
-Event platform for creation, registration and announcements, with **real-time updates** and **analytics dashboards** for large student communities.
+### 🎉 [EventSphere](https://github.com/arjunkadampatil/eventsphere)
+University event platform: discover events, register with **QR tickets**, get **live announcements**, scan attendance and issue certificates.
 
-`Flask` `Node.js` `MongoDB`
+`React` `Node.js` `Express` `MongoDB` `Socket.IO`
 
 </td>
 <td width="50%" valign="top">
@@ -133,10 +133,10 @@ Extracts skills from resumes with an NLP pipeline and recommends job roles, usin
 <tr>
 <td width="50%" valign="top">
 
-### 📈 StackOverflow Tag Trend Analyzer
-Processes **400K+ real-world records**, exposes trend analysis through **REST APIs**, and visualises it on interactive dashboards.
+### 📈 [Stack Overflow Trends](https://github.com/arjunkadampatil/stackoverflow-trends)
+How Stack Overflow questions for **65 technologies** rose and fell from 2009 to today: a rising/declining leaderboard, a tag co-occurrence network and backtested forecasts.
 
-`Python` `Flask` `Pandas` `Chart.js`
+`React` `D3` `TypeScript` `pandas`
 
 </td>
 <td width="50%" valign="top">
@@ -145,6 +145,24 @@ Processes **400K+ real-world records**, exposes trend analysis through **REST AP
 An implementation of **Myers' O(ND) diff**, the shortest-edit-script algorithm behind `git diff`.
 
 `Python` `Algorithms`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔎 [Mini Search Engine](https://github.com/arjunkadampatil/mini-search-engine)
+A search engine built from scratch over **5,000 Wikipedia CS articles**: crawler, positional inverted index in SQLite, BM25/TF-IDF with PageRank, SimHash dedup, and phrase and boolean queries.
+
+`Python` `SQLite` `FastAPI` `React`
+
+</td>
+<td width="50%" valign="top">
+
+### 🧬 [GAN Augmentation for Medical Data](https://github.com/arjunkadampatil/GAN-medicalAugmentation)
+Does synthetic data help? Class-conditional DCGAN augmentation for small MedMNIST datasets, with a multi-seed study and an in-browser demo.
+
+`PyTorch` `GAN` `ONNX Runtime Web` `React`
 
 </td>
 </tr>
@@ -161,8 +179,8 @@ An implementation of **Myers' O(ND) diff**, the shortest-edit-script algorithm b
 | [Artificial-Intelligence-Fall-2025](https://github.com/arjunkadampatil/Artificial-Intelligence-Fall-2025) | AI course repository (Fall 2025) |
 | [Graph-Tree-Tutorial](https://github.com/arjunkadampatil/Graph-Tree-Tutorial) | Graph and tree algorithms tutorial |
 | [gupta-sweets](https://github.com/arjunkadampatil/gupta-sweets) | Responsive React brand site with light/dark themes and animations |
-| [Backend_DHP_Project](https://github.com/arjunkadampatil/Backend_DHP_Project) · [Frontend_DHP_project](https://github.com/arjunkadampatil/Frontend_DHP_project) | Split frontend/backend web project |
-| [Integrating_frontend_and_backend](https://github.com/arjunkadampatil/Integrating_frontend_and_backend) | Wiring a frontend to a backend API |
+| [library-lending-tdd](https://github.com/arjunkadampatil/library-lending-tdd) | Spring Boot and React library app built test-first |
+| [Arjun-Kadam](https://github.com/arjunkadampatil/Arjun-Kadam) | First-year coursework pages: linear algebra, communication, Python |
 
 </details>
 
