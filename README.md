@@ -123,10 +123,10 @@ University event platform: discover events, register with **QR tickets**, get **
 </td>
 <td width="50%" valign="top">
 
-### 🧭 Career Path Finder (NLP)
-Extracts skills from resumes with an NLP pipeline and recommends job roles, using scraped postings and keyword trends.
+### 🧭 [Career Path Finder](https://github.com/arjunkadampatil/careerpath-ai)
+Resume analyzer and job matcher that runs entirely in your browser: an ATS-style score (skills, MiniLM semantic match and TF-IDF), missing skills, role recommendations with roadmaps, and a bullet improver.
 
-`Python` `NLP` `BeautifulSoup`
+`React` `TypeScript` `NLP` `WebAssembly`
 
 </td>
 </tr>
