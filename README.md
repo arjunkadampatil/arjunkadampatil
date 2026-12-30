@@ -1,6 +1,6 @@
 ## Hi, I'm Arjun Kadam
 
-B.Tech Computer Science student at **Sitare University** (with SRMU, Lucknow), graduating May 2028. I build full-stack apps and ML systems and ship them live. I'm co-founder and tech lead of [Karigari Andaz](https://karigariandaz.myshopify.com), a store for hand-embroidered Lucknow chikankari.
+B.Tech Computer Science and Engineering (CSE) student at **Sitare University** (with SRMU, Lucknow), graduating May 2028. I build across computer science: full-stack web apps, backend systems and APIs, machine learning and deep learning, data science and analytics, search and information retrieval, and programming languages, and I ship every project live. I'm co-founder and tech lead of [Karigari Andaz](https://karigariandaz.myshopify.com), a store for hand-embroidered Lucknow chikankari.
 
 **Portfolio:** [arjunkadam.vercel.app](https://arjunkadam.vercel.app) · [Resume (PDF)](https://arjunkadam.vercel.app/Arjun_Kadam_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/arjun-kadam-a2394631a) · [LeetCode](https://leetcode.com/u/arjunkadampatil) · [Email](mailto:arjunkadampatil693@gmail.com)
 
